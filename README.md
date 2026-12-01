@@ -895,3 +895,5 @@ Please feel free to make a PR to add writeups you may have. All credit for anyth
 * [Pwning Home Assistant Green: Pre-Auth RCE in Eclipse Mosquitto | born0monday](https://born0monday.me/posts/ha-green-mosquitto-rce/)
 * [Secure Exclaves and Ambient Sensing - Apple Security Research](https://security.apple.com/blog/secure-exclaves/)
 * [How I accidentally became a millionaire  lyra's epic blog](https://lyra.horse/blog/2026/11/disinformation-machine/)
+* [ARTEX, go hack yourself: How we got RCE in ARTEX | Baldur Security](https://baldur.dk/blog/artex-go-hack-yourself/)
+* [Unauthenticated Remote Takeover Via Critical Milvus Vulnerability](https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/)
