@@ -897,3 +897,5 @@ Please feel free to make a PR to add writeups you may have. All credit for anyth
 * [How I accidentally became a millionaire  lyra's epic blog](https://lyra.horse/blog/2026/11/disinformation-machine/)
 * [ARTEX, go hack yourself: How we got RCE in ARTEX | Baldur Security](https://baldur.dk/blog/artex-go-hack-yourself/)
 * [Unauthenticated Remote Takeover Via Critical Milvus Vulnerability](https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/)
+* [4 Vulnerabilities That Enabled a gVisor Escape: Defense in Depth in the AI Era
+ - Xint Blog | Insights from Offensive Security Researchers](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape)
