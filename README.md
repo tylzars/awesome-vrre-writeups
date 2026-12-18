@@ -899,3 +899,4 @@ Please feel free to make a PR to add writeups you may have. All credit for anyth
 * [Unauthenticated Remote Takeover Via Critical Milvus Vulnerability](https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/)
 * [4 Vulnerabilities That Enabled a gVisor Escape: Defense in Depth in the AI Era
  - Xint Blog | Insights from Offensive Security Researchers](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape)
+* [Dirty Wrap: any user becomes root through kTLS](https://agus.red/DirtyWrap#bug)
