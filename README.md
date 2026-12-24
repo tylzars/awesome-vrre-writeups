@@ -900,3 +900,4 @@ Please feel free to make a PR to add writeups you may have. All credit for anyth
 * [4 Vulnerabilities That Enabled a gVisor Escape: Defense in Depth in the AI Era
  - Xint Blog | Insights from Offensive Security Researchers](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape)
 * [Dirty Wrap: any user becomes root through kTLS](https://agus.red/DirtyWrap#bug)
+* [Playing with patch diffing: achieving RCE from KB5002870 (SharePoint) - Adepts of 0xCC](https://adepts.of0x.cc/sharepoint-rce-kb50002870/)
